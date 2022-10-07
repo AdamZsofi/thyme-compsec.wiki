@@ -5,12 +5,10 @@
 1.3. The users shall be able to add comments for CAFF files.
 1.4. The administrator shall be able to modify/delete TODO data.
 
-TODO use case diagram
-
+![use cases](https://github.com/AdamZsofi/thyme-compsec/blob/main/doc/img/use-cases-1.png)
 ## System Context
 
-TODO add diagram
-
+![system context](https://github.com/AdamZsofi/thyme-compsec/blob/main/doc/img/system-context.png)
 TODO use cases döntéstől az adminok adatos cuccairól függ némelyik req
 ## Safety Requirements
 
