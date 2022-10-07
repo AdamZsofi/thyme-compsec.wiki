@@ -20,7 +20,9 @@ TODO are we going to use passwords?
 
 2.1. The users shall not be able to see each other's passwords.
 
-2.2. The users shall not be able to see each other's usernames except of commenters.
+2.2. The users shall not be able to see other's downloads.
+
+2.2. The users shall not be able to see other's search history.
 
 2.3. Only administrators shall be able to see the logs.
 
@@ -50,6 +52,7 @@ TODO depends on admin modify data thing
 ### Authorization
 
 TODO ???
+6.1. 
 
 ### Auditing
 7.1. User activities shall be logged.
