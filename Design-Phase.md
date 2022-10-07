@@ -11,18 +11,10 @@
 
 ## System Context
 
-# Threat Assesment
-## Assets
-### Dataflow Diagram
-### System Use Case Scenarios
-
-## Attacker Model
-(STRIDE & policies/features to prevent these attacks)
-
 ## Architecture Design
 ### Interfaces
 ### Component Diagrams
-(<<critical>> high kell)
+(critical high kell)
 ### Sequence Diagrams
 
 # Testing
