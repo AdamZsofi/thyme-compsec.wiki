@@ -8,6 +8,8 @@
 
 1.4. The administrator shall be able to modify/delete TODO data.
 
+TODO modify diagram based on decision on admin stuff
+
 ![use cases](https://github.com/AdamZsofi/thyme-compsec/blob/main/doc/img/use-cases-1.png)
 ## System Context
 
