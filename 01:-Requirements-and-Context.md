@@ -9,8 +9,8 @@
 ## System Context
 
 ![system context](https://github.com/AdamZsofi/thyme-compsec/blob/main/doc/img/system-context.png)
-TODO use cases döntéstől az adminok adatos cuccairól függ némelyik req
 ## Safety Requirements
+TODO use cases döntéstől az adminok adatos cuccairól függ némelyik req
 
 ### Confidentiality
 TODO are we going to use passwords?
