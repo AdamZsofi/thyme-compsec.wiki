@@ -17,6 +17,7 @@ TODO use cases döntéstől az adminok adatos cuccairól függ némelyik req
 
 ### Confidentiality
 TODO are we going to use passwords?
+
 2.1. The users shall not be able to see each other's passwords.
 
 2.2. The users shall not be able to see each other's usernames except of commenters.
@@ -30,6 +31,7 @@ TODO are we going to use passwords?
 
 ### Availability
 TODO depends on admin modify data thing
+
 4.1. Administrators can add new CAFF files at any time
 
 4.2. Administrators can remove new CAFF files at any time
