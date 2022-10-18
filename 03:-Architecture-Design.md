@@ -40,5 +40,9 @@ Register use case shows the two possible trace of the
 ![szambizt-Seq-download](https://user-images.githubusercontent.com/37505930/196491111-252dfb44-ddc2-4198-9671-172977e8ae89.jpg)
 
 #### Search image
+Possible outcomes: 
+ - at least 1 image found --> returning a list of preview images
+ - no matching found in filenames --> empty list, no preview
 
-![szambizt-Search image](https://user-images.githubusercontent.com/37505930/196508096-103a9b29-9e97-4fb5-ac3e-b96d32723dd2.jpg)
+![szambizt-Search image (1)](https://user-images.githubusercontent.com/37505930/196508889-e1f2008a-7dea-40ab-8ba4-de4910c35ea8.jpg)
+
