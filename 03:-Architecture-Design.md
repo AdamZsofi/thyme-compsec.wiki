@@ -24,18 +24,21 @@ We created sequence diagrams to the most important use-cases.
 
 Register use case shows the two possible trace of the 
 
-### Register
+#### Register
 ![szambizt-Seq-register](https://user-images.githubusercontent.com/37505930/196490856-af853dad-e44e-4714-a175-2d78ad39fbbc.jpg)
 
-### login
+#### login
 
 ![szambizt-Seq-login](https://user-images.githubusercontent.com/37505930/196490952-7edefcfe-5b83-4112-8381-e46fa3713c6f.jpg)
 
-### upload file
+#### upload file
 
 ![szambizt-Seq-upload](https://user-images.githubusercontent.com/37505930/196491038-c11b2791-ee28-464d-a90d-be009bdc4c31.jpg)
 
-### download file
+#### download file
 
 ![szambizt-Seq-download](https://user-images.githubusercontent.com/37505930/196491111-252dfb44-ddc2-4198-9671-172977e8ae89.jpg)
 
+#### Search image
+
+![szambizt-Search image](https://user-images.githubusercontent.com/37505930/196508096-103a9b29-9e97-4fb5-ac3e-b96d32723dd2.jpg)
