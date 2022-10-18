@@ -61,3 +61,12 @@ Possible outcomes:
 
 ![szambizt-Search image (1)](https://user-images.githubusercontent.com/37505930/196508889-e1f2008a-7dea-40ab-8ba4-de4910c35ea8.jpg)
 
+
+### Commenting
+
+Possible outcomes: 
+ - Success
+ - Failure: no comment, because of invalid user or image.
+
+![szambizt-Seq-download (1)](https://user-images.githubusercontent.com/37505930/196511516-41258fda-068e-45a6-9c85-95f203a34a74.jpg)
+
