@@ -19,7 +19,10 @@ As some of the operations (e.g. commenting) require both the files and the user 
 Based on the privileges, the image handler should decide whether the operation is allowed or not, to do this, it needs to know the privileges of the users. There is an other dedicated  interface to query the role.
 
 
-### Sequence Diagrams
+### System behavior - Sequence Diagrams
+We created sequence diagrams to the most important use-cases.
+
+Register use case shows the two possible trace of the 
 
 ### Register
 ![szambizt-Seq-register](https://user-images.githubusercontent.com/37505930/196490856-af853dad-e44e-4714-a175-2d78ad39fbbc.jpg)
