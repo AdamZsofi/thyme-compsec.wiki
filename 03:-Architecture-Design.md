@@ -14,6 +14,11 @@ The system consists of multiple components. The system provides multiple interfa
 ### Component Diagram
 ![szambizt-Component (1)](https://user-images.githubusercontent.com/37505930/196500273-7ef8581b-3858-4421-a159-76edc29fa1f6.jpg)
 
+We store the users data in a User database. To query this data, we will implement a separate logical component. The image storing and handling will be implemented in a similar manner.
+As some of the operations (e.g. commenting) require both the files and the user as well, we introduced ann interfaces between the logical components.
+Based on the privileges, the image handler should decide whether the operation is allowed or not, to do this, it needs to know the privileges of the users. There is an other dedicated  interface to query the role.
+
+
 ### Sequence Diagrams
 
 ### Register
