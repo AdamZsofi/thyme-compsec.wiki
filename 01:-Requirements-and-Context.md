@@ -17,9 +17,15 @@
 Note: Removing a CAFF file also removes the comments added to it earlier.
 
 ### User Management Use Cases
+
+User management use cases based corresponding to functional requirements:
+
 ![user management use cases](https://github.com/AdamZsofi/thyme-compsec/blob/main/doc/img/usecases-1.png)
 
 ### Functional Use Cases
+
+Functional use cases based corresponding to functional requirements:
+
 ![functional use cases](https://github.com/AdamZsofi/thyme-compsec/blob/main/doc/img/usecases-2.png)
 ## System Context
 
