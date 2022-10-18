@@ -30,7 +30,7 @@ Possible outcomes:
 
 ![szambizt-Seq-register](https://user-images.githubusercontent.com/37505930/196490856-af853dad-e44e-4714-a175-2d78ad39fbbc.jpg)
 
-### login
+### Login
 
 Possible outcomes: 
  - Success
