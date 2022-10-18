@@ -1,28 +1,21 @@
 ## Architecture Design
 ### Interfaces
 The system consists of multiple components. The system provides multiple interfaces for the users and administrator(s).
-- Registration
+- Register: A user can register new account.
 - Login: Users can login into their account.
+- Modify user data: Administrators can modify user data. 
+- Remove user: Administrators can manually remove users.
 - Upload image: Users can upload CAFF files through this interface.
-- Download Image: Users can download CAFF files through this interface.
-- Commenting: Users can add comments to the CAFF files.
-- Browsing: Users can search for the files by name.
-- Buy image: Users can buy CAFF files through this interface.
-- Modify data: Administrators can modify some data. 
-- Delete data: Administrators can delete some data.
+- Download image: Users can download CAFF files through this interface. (payment included)
+- Search image: Users can search images.
+- Get all images: Users can see the preview of the images.
+- Comment: Users can write comments to the CAFF files.
+- Delete image: Administrators can delete images and their comments.
 ### Component Diagram
-![szambizt-Component](https://user-images.githubusercontent.com/37505930/196490557-3364acc0-e816-4753-9c2a-1787a802c5b7.jpg)
+![szambizt-Component (1)](https://user-images.githubusercontent.com/37505930/196500273-7ef8581b-3858-4421-a159-76edc29fa1f6.jpg)
 
 ### Sequence Diagrams
-> markdown teszt, drawio seq diagram jobb lesz
-```mermaid
-sequenceDiagram
-A-->B: asd
-A->>B: ASD2
-B--xA: AASD3
-C-->>A: ASD4
-A-xC: asd5
-```
+
 ### Register
 ![szambizt-Seq-register](https://user-images.githubusercontent.com/37505930/196490856-af853dad-e44e-4714-a175-2d78ad39fbbc.jpg)
 
