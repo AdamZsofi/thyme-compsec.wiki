@@ -36,7 +36,7 @@ Functional use cases based corresponding to functional requirements:
 
 2.2. The users shall not be able to see other's downloads.
 
-2.2. The users shall not be able to see other's search history.
+2.2. The users shall not be able to see the logs.
 
 2.3. Only administrators shall be able to see the logs.
 
