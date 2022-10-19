@@ -35,3 +35,7 @@ The attacker is being modeled via the STRIDE framework:
 - realize role-based authentication for user and administrator roles
 - activities shall be logged
 - databases shall be password protected
+- prepared statements on the server to prevent SQL injection attacks
+- use compiler security features for the native component to make binary exploitation harder (e.g. `-fstack-protector`, `-mshstk`, `fsanitize=cfi`)
+- HTML encoding to prevent stored XSS attacks
+- bcrypt to safely hash passwords
