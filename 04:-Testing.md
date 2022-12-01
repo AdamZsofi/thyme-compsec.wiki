@@ -11,5 +11,4 @@ For the functional testing we will create test cases for every use cases, to cov
 
 ### Dynamic testing of CAFF Parser
 - Fuzzing ([libfuzzer](https://github.com/google/fuzzing/blob/master/tutorial/libFuzzerTutorial.md))
-- Memory leak analysis ([valgrind](https://valgrind.org/))
 - Test cases handout
