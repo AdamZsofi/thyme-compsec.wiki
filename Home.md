@@ -6,3 +6,10 @@
 [03: Architecture Design](https://github.com/AdamZsofi/thyme-compsec/wiki/03:-Architecture-Design)
 
 [04: Testing](https://github.com/AdamZsofi/thyme-compsec/wiki/04:-Testing)
+
+# Implementation
+[11: Native Component]()
+
+[12: Server Component](https://github.com/AdamZsofi/thyme-compsec/wiki/12:-Server-component)
+
+[13: Frontend]()
