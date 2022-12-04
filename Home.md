@@ -12,6 +12,6 @@
 # Implementation
 [Dynamic Tools: Libfuzzer]()
 
-[Static Tools: Sonarlint]
+[Static Tools: Sonarlint]()
 
 [User Handling and Other Development Documentation](https://github.com/AdamZsofi/thyme-compsec/wiki/12:-Server-component)
