@@ -6,7 +6,7 @@
 5. For development purposes the project uses self-signed SSL certificates. These have to be trusted by you browser. For this you have to open [https://localhost:8080](https://localhost:8080) (the server) in your browser and most browsers will ask you if you want to continue and trust this site. Enable this.
 6. Now you can open [https://localhost:3000](https://localhost:3000), trust this site as well and now you have the project ready to use.
 
-First you either have to sign in, either as user or admin with the given passwords or register by clicking on the link for *sign up* and adding your username and password.
+First you either have to sign in, either with the username *user* or *admin* with the given passwords or register by clicking on the link for *sign up* and adding your username and password.
 
 When you are logged in, the CAFF files are listed on the main page. You can search based on tags, check the previews and buy and download them by clicking on them. You can also add and read comments. You can also upload your own caff file if you click on *Upload* on the main page.
 
