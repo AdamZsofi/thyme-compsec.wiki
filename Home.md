@@ -10,7 +10,7 @@
 [04: Testing](https://github.com/AdamZsofi/thyme-compsec/wiki/04:-Testing)
 
 # Implementation
-[Dynamic Tools: Libfuzzer]()
+[Dynamic Tools: Libfuzzer](https://github.com/AdamZsofi/thyme-compsec/wiki/Dynamic-Tools:-Libfuzzer)
 
 [Static Tools: Sonarlint]()
 
