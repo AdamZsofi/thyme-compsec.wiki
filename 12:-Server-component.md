@@ -28,7 +28,7 @@ The authorization is configured here (and at the controller part as well, when w
 We decided to use form login (instead of http basic), which is configured here (url, handlers etc) alongside the logout and exception handling.
 All the necessary repositories and the user details manager is autowired here.
 
-## Contoller
+## Controller
 The controller part contains four main controllers.
 All the controllers contain exception handlers as well, which block all the messages.
 In case of failures or errors, only `BAD REQUEST` status code is sent.
