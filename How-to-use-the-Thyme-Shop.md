@@ -1,6 +1,6 @@
 ## How to try this project
 1. Clone [this](https://github.com/AdamZsofi/thyme-compsec) repository
-2. In *Dockerfile.server* (in the root directory of the repository) change the `ENV THYME_USER_PASS=userPass` and `ENV THYME_ADMIN_PASS=adminPass` lines to the passwords you would like to use with the built-in user accounts. (Preferably something stronger - for the non built-in users the site and server won't let you use weak passwords, these users are created for development purposes.)
+2. In *Dockerfile.server* (in the root directory of the repository) change the `ENV THYME_USER_PASS=userPass` and `ENV THYME_ADMIN_PASS=adminPass` lines to the passwords you would like to use with the built-in user accounts. (Preferably something stronger - for the non built-in users the site and server won't let you use weak passwords, but these users are created only for development purposes.)
 3. run `docker-compose build`
 4. run `docker-compose up`
 5. For development purposes the project uses self-signed SSL certificates. These have to be trusted by you browser. For this you have to open [https://localhost:8080](https://localhost:8080) (the server) in your browser and most browsers will ask you if you want to continue and trust this site. Enable this.
