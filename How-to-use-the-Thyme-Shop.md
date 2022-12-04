@@ -14,4 +14,5 @@ If you are an admin, you are also able to delete CAFF files while viewing their 
 
 ## Development
 The react frontend was created with nextjs, using visual studio code. We are using nodejs v16.16.0.
+
 The Spring server is an intellij project and can be opened in Intellij IDEA. We are using Java 17.
