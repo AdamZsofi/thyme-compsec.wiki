@@ -14,4 +14,4 @@
 
 [Static Tools: Sonarlint]()
 
-[User Handling and Other Development Documentation](https://github.com/AdamZsofi/thyme-compsec/wiki/12:-Server-component)
+[User Management and Other Development Documentation](https://github.com/AdamZsofi/thyme-compsec/wiki/User-Management-and-Other-Development-Documentation)
