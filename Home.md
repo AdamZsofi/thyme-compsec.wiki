@@ -1,3 +1,5 @@
+[How to try this project](https://github.com/AdamZsofi/thyme-compsec/wiki/How-to-use-the-Thyme-Shop)
+
 # Design Phase
 [01: Requirements and Context](https://github.com/AdamZsofi/thyme-compsec/wiki/01:-Requirements-and-Context)
 
@@ -8,8 +10,8 @@
 [04: Testing](https://github.com/AdamZsofi/thyme-compsec/wiki/04:-Testing)
 
 # Implementation
-[11: Native Component]()
+[Dynamic Tools: Libfuzzer]()
 
-[12: Server Component](https://github.com/AdamZsofi/thyme-compsec/wiki/12:-Server-component)
+[Static Tools: Sonarlint]
 
-[13: Frontend]()
+[User Handling and Other Development Documentation](https://github.com/AdamZsofi/thyme-compsec/wiki/12:-Server-component)
