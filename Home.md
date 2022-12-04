@@ -12,6 +12,6 @@
 # Implementation
 [Dynamic Tools: Libfuzzer](https://github.com/AdamZsofi/thyme-compsec/wiki/Dynamic-Tools:-Libfuzzer)
 
-[Static Tools: Sonarlint]()
+[Static Tools: Sonarlint](https://github.com/AdamZsofi/thyme-compsec/wiki/Static-Tools:-Sonarqube)
 
 [User Management and Other Development Documentation](https://github.com/AdamZsofi/thyme-compsec/wiki/User-Management-and-Other-Development-Documentation)
